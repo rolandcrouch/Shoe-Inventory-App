@@ -1,2 +1,0 @@
-# Hyperion
-Bootcamp Repository
